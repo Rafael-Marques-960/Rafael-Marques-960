@@ -6,8 +6,8 @@
     </td>
     <!-- Lado Direito: Seus Status -->
     <td width="50%" align="right" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=Rafael-Marques-960&show_icons=true&theme=tokyonight" width="90%"><br><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafael-Marques-960&layout=compact&theme=tokyonight" width="90%">
+      <img src="./assets/stats.svg" width="90%"><br><br>
+      <img src="./assets/top-langs.svg" width="90%">
     </td>
   </tr>
 </table>
