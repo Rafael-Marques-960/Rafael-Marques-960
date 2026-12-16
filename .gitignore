@@ -1,0 +1,9 @@
+# macOS & Windows
+.DS_Store
+._*
+Thumbs.db
+
+# IDEs & logs
+.vscode/
+.idea/
+*.log
